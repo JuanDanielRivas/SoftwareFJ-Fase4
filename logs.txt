@@ -1,0 +1,10 @@
+2026-11-22 20:58:39,922 - INFO - Cliente 1 registrado
+2026-11-22 20:58:39,923 - INFO - Cliente 2 registrado
+2026-11-22 20:58:39,923 - ERROR - Cliente inv�lido: Correo inv�lido
+2026-11-22 20:58:39,923 - INFO - Servicio Sala creado
+2026-11-22 20:58:39,923 - INFO - Servicio Equipo creado
+2026-11-22 20:58:39,924 - INFO - Servicio Asesor�a creado
+2026-11-22 20:58:39,924 - ERROR - Servicio inv�lido: La capacidad debe ser mayor a 0
+2026-11-22 20:58:39,924 - INFO - Reserva confirmada
+2026-11-22 20:58:39,925 - INFO - Reserva cancelada
+2026-11-22 20:58:39,925 - ERROR - Reserva fallida: No se puede confirmar una reserva cancelada
